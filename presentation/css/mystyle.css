@@ -14,3 +14,11 @@
   margin-bottom: 0.5em;
   color: #fde725;  /* viridis yellow = high visibility */
 }
+
+.reveal-viewport {
+    background-color: #172C49;
+}
+
+.reveal {
+    background-color: #172C49;
+}

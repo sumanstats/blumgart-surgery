@@ -22,19 +22,21 @@
 
 ::: {.callout-note}
 
-### **DONOR → RECIPIENT → OPERATION → RESUSCITATION**
+### Causes of EAD (Early Allograft Dysfunction)
+
+**DONOR → RECIPIENT → OPERATION → RESUSCITATION**
 
 **DONOR**
 
-* Macrosteatosis
+* High levels of macrosteatosis
 * Location
 * Weight
-* DCD
+* DCD donor
 
 **RECIPIENT**
 
 * Obesity
-* HCC
+* Recipient HCC
 
 **OPERATION**
 
@@ -44,8 +46,8 @@
 
 **RESUSCITATION/INTRAOPERATIVE COURSE**
 
-* Postreperfusion syndrome
-* FFP transfusion
+* Severity of postreperfusion syndrome
+* Amount of transfused FFP
 
 :::
 
