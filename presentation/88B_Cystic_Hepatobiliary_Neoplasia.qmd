@@ -1,936 +1,616 @@
 ---
 title: "Cystic Hepatobiliary Neoplasia"
-format: 
+subtitle: "Chapter 88B"
+format:
   revealjs:
-    theme: dark
+    theme: sky
+    slide-number: true
+    progress: true
+    scrollable: true
 ---
 
-## Overview: Nonparasitic Cystic Liver Lesions
-
-- **Simple cysts** are the vast majority of nonparasitic cystic liver lesions
-- Characteristics of simple cysts:
-  - Unilocular
-  - No communication with biliary tree
-  - Serous content
-  - Not considered tumors
-  - No malignant potential
-  - Do not tend to recur after partial resection
-
-## Overview: Cystic Malignancies
-
-- Primary or secondary solid hepatic malignancies may become cystic due to tumor necrosis
-- **Extremely rare** for them to be totally cystic
-- Reported in case reports for:
-  - Embryonic liver sarcoma
-  - Malignant fibrous histiocytoma
-  - Metastases from neuroendocrine tumors
-  - Metastases from colorectal primary tumors
-
-## Overview: Primarily Cystic Hepatobiliary Neoplasms
-
-- Extremely rare group of cystic tumors of **biliary origin**
-- Include both:
-  - **Benign** tumors (with malignant potential)
-  - **Malignant** tumors
-- Previously designated as:
-  - Cystadenoma
-  - Cystadenocarcinoma
-
-## Overview: Modern Classification
-
-- Increasing evidence suggests biliary cystic neoplasia includes a wider group of entities
-- Analogous to pancreatic tumors:
-  - **Mucinous Cystic Neoplasms (MCNs)**
-  - **Intraductal Papillary Mucinous Neoplasms (IPMNs)**
-- Key distinguishing features:
-  - Presence or absence of **ovarian stroma (OS)**
-  - Whether **luminal communication** exists with bile ducts
-
-## Overview: WHO 2010 Classification
-
-- WHO Classification of Tumours of the Digestive System (2010) proposed:
-  - **MCN**: when ovarian stroma is present
-  - **IPMN-B**: when tumor communicates with biliary tree
-- Some cystic neoplasms lack **both** OS and bile duct communication
-- MCN to IPMN-B ratio varies geographically:
-  - **>1 in the West**
-  - **<1 in Asia**
-
-## Overview: Classification Challenges
-
-- WHO-2010 classification is **not widely applied** even today
-- Detailed pathologic descriptions not always provided in literature
-- Confusion with:
-  - Atypical benign cysts
-  - Cystic forms of intrahepatic cholangiocarcinoma (ICC)
-- Limited number of large series due to tumor rarity
-- Most references are case reports
-
-## Definition: Original Criteria (Edmondson, 1958)
-
-The initial strict definition included **three distinctive features**:
-
-1. **Multilocular** – composed of multiloculated cysts
-2. **Lined by columnar epithelium**
-3. **Accompanied by densely cellular ovarian-like stroma**
-
-## Definition: Revision by Devaney et al. (1994)
-
-- Retrospective analysis of 70 patients
-- Original definition considered **too restrictive**:
-  - OS was **inconsistently** observed
-  - Not all lesions were multilocular
-  - Epithelium not exclusively columnar (1/3 had cuboidal epithelium)
-- Suggested including:
-  - Tumors **with and without** OS
-  - Tumors with **unilocular** gross appearance
-
-## Definition: Findings from Devaney et al. Study
-
-- Only **14%** of tumors lacked ovarian stroma
-- Only **single patient** had a unilocular tumor (actually a cystadenocarcinoma)
-- OS-positive tumors: **exclusively in women**
-- OS-negative tumors: **both sexes**, potentially different clinical course
-- Revision may have introduced confusion due to inconsistent pathologic descriptions
-
-## Definition: Two Distinct Groups
-
-Based on stroma and biliary communication:
-
-| Feature | MCN | IPMN-B |
-|---------|-----|--------|
-| Ovarian Stroma | Present | Absent |
-| Bile Duct Communication | Typically No | Yes |
-| Pancreatic Counterpart | Mucinous Cystadenoma | IPMN-P |
-
-## Definition: Cyst-Forming IPMN-B
-
-- Most IPMN-B cases present as **tubular or fusiform dilation** of involved bile duct
-- Some present as **cystic dilations**
-- Known as **cyst-forming IPMN-B**
-- Resembles cyst-forming branch-duct IPMN-P
-
-## MCN of the Liver: Introduction
-
-- Most classic primary cystic tumors of the liver
-- Of **biliary origin**
-- May occur anywhere along biliary tree:
-  - Common hepatic duct
-  - Cystic duct
-  - Gallbladder
-- **Most frequent location**: Liver (83%–94% of patients)
-- Inherent risk of **malignant transformation**
-
-## MCN of the Liver: Incidence
-
-- **Exceedingly rare** tumors
-- No accurate incidence estimates available
-- Two largest series: 52 and 54 patients
-- Most studies involve **fewer than 10 patients**
-- Early 2000s estimate: **fewer than 200 patients** reported
-- Often quoted: <5% of cystic liver lesions (likely **overestimated**)
-
-## MCN Pathology: General Features
-
-- Almost always **solitary**
-- Size range: **<1 cm to 40 cm**
-- Mean diameter: **15 cm** (suggests slow growth)
-- Location distribution:
-  - Right liver: ~33%
-  - Left liver: ~33%
-  - Both lobes: ~33%
-- **Striking feature**: High proportion in **segment IV** or left liver
-
-## MCN Pathology: Gross Appearance
-
-- **Grossly lobulated** and **multiloculated**
-- Content: Clear to mucinous fluid
-- Hemorrhagic fluid: **very rare** → raises suspicion of malignancy
-- Bilious content: **very unusual** (lack of biliary communication is distinctive)
-- Fistulization into biliary tree has been reported (rare)
-
-## Figure 88B.1: Cystadenoma with Ovarian-Like Stroma (CT Imaging)
-
-**Description:**
-- Thin-walled cyst with septa in **segment IV**
-- Image A: Without contrast injection
-- Image B: Septa **enhance** after contrast agent injection
-- Segment IV location occurs frequently in MCN
-
-## MCN Pathology: Internal Lining
-
-- Generally **smooth** but may contain:
-  - **Microscopic** polypoid lesions
-  - **Macroscopic** polypoid lesions (rare)
-- Three distinct layers:
-  1. **Epithelial layer**
-  2. **Mesenchymal stroma**
-  3. **Outer collagen connective tissue** (separates from adjacent parenchyma)
-
-## Figure 88B.2: Internal Lining of Cystadenoma
-
-**Description:**
-- Image A: Microscopic polypoid lesions (arrows)
-- Image B: Macroscopic polypoid lesions (arrows)
-- Smooth internal lining with focal projections
-
-## MCN Pathology: Epithelial Lining
-
-- Glandular, **nonciliated** cells in single flat row
-- Occasional features:
-  - Papillary or polypoid projections
-  - Pseudostratifications
-  - Crypt-like invaginations
-- Epithelium type:
-  - **Columnar**: 2/3 of patients
-  - **Columnar + Cuboidal**: 1/3 of patients
-- May show **denuded areas** with chronic inflammation
-
-## MCN Pathology: Epithelial Cell Features
-
-- **Basally located nuclei**
-- **Intracellular mucin**
-- Mucinous epithelium may be **lacking in up to 20%** of cases
-  - May represent initial phase of tumor
-- Papillary infoldings occasionally present
-- **Mild epithelial atypia**: focally present in most patients
-
-## MCN Pathology: Dysplasia and Metaplasia
-
-- **Severe dysplasia** (high-grade):
-  - Multilayer appearance
-  - Hyperchromatic cells
-  - Loss of polarity
-  - **Much less frequent**
-- **Intestinal metaplasia**:
-  - Rare
-  - Numerous goblet cells
-- **Both are suggestive of high risk of malignant transformation**
-
-## MCN Pathology: Immunophenotype of Epithelium
-
-| Marker | Staining Pattern |
-|--------|------------------|
-| CEA | Strong, diffuse cytoplasmic |
-| CA 19-9 | Strong, diffuse cytoplasmic |
-| CA-125 | Focal or absent |
-| CK-7, CK-19, CK-8, CK-18 | Positive (biliary origin) |
-| Inhibin-α | Negative |
-| Vimentin | Negative |
-| Estrogen/Progesterone receptors | Negative |
-| CD56 | Focal expression only |
-
-## Figure 88B.3: Histopathology of Cystadenoma
-
-**Description:**
-- **A**: Macroscopic multilocular cyst
-- **B**: H&E staining – regular epithelium, ovarian-like stroma, hyalinized fibrous band
-- **C**: Progesterone-receptor positive cells in stroma
-- **D**: Simple biliary cyst for comparison (cuboidal epithelium, no ovarian stroma)
-
-## MCN Pathology: Ovarian-Like Stroma
-
-- **Compact arrangement** of bland, spindle-shaped cells
-- Round to oval nuclei
-- Reminiscent of ovarian stroma
-- Also resembles **primitive mesenchymal elements** of developing biliary system
-- Distribution:
-  - Abundant/diffuse: ~50% of patients
-  - Focal: ~10% of patients
-- **Mitotic activity not prominent**
-
-## MCN Pathology: Stromal Immunophenotype
-
-| Marker | Expression |
-|--------|------------|
-| Estrogen receptors | Positive |
-| Progesterone receptors | Positive |
-| Inhibin-α | Positive |
-| α-Smooth muscle actin | Positive |
-| Vimentin | Positive |
-| Desmin | Positive |
-| CEA | Negative |
-| CA 19-9 | Negative |
-| CA-125 | Negative |
-
-## MCN Pathology: Capsule and Enucleation
-
-- **Densely hyalinized pseudocapsule** surrounds tumor
-- Separates tumor from adjacent liver tissue
-- Explains why these tumors can be **enucleated**
-- Similarities exist between hepatic and pancreatic mucinous cystadenomas
-- Hepatic tumors may have:
-  - Denser, more abundant stroma
-  - More intense hormone receptors
-  - More inhibin-α
-
-## MCN: Risk Factors and Origin
-
-- **No clearly identified risk factors** apart from sex
-- Exclusively observed in **women** (>90%)
-- History of oral contraceptive use: **not a distinctive feature**
-- Unclear whether congenital or acquired neoplastic lesions
-
-## MCN: Origin Hypotheses
-
-- Striking resemblance among cystadenomas with OS in:
-  - Liver
-  - Pancreas
-  - Retroperitoneum
-  - Ovary
-- Common OS contains:
-  - Estrogen and progesterone receptors
-  - Inhibin-α
-- Suggests **common pathway of tumor development**
-
-## MCN: Ectopic Ovarian Cell Migration Hypothesis
-
-- During embryonic development, **ectopic ovarian cells** migrate to liver/pancreas
-- Release hormones and growth factors
-- Cause endodermally derived epithelium to proliferate
-- Supporting evidence:
-  - Primordial gonads located under diaphragm before descent
-  - At level of liver and pancreatic tail
-  - Gonadal surface cells show **activated morphology**
-
-## MCN: Embryonic Rest Hypothesis
-
-- OS resembles **primitive embryonic mesenchyma** of:
-  - Embryonic gallbladder
-  - Large bile ducts
-- Tumors could derive from:
-  - Ectopic embryonal tissue destined to form gallbladder
-  - Ectopic embryonic rests of primitive foregut sequestered in liver
-- Endocrine cells present in ~50% of cystadenomas → compatible with **peribiliary gland** origin
-
-## MCN: Presentation – Demographics
-
-- **Exclusively in women** (with few exceptions)
-- Age at diagnosis: **1 year to 70 years**
-- Peak: **Fourth to early fifth decade**
-- Increasingly discovered **incidentally** due to liberal use of imaging
-
-## MCN: Presentation – Symptoms
-
-**Common symptoms:**
-- Epigastric or right upper quadrant pain
-- Vague abdominal complaints (discomfort, swelling)
-- Palpable abdominal mass (moves freely with respiration)
-
-**Due to large size:**
-- Gradual increase in abdominal girth
-- Compression of stomach or duodenum
-- Insidious onset, prolonged evolution before treatment
-
-## MCN: Presentation – Acute Episodes
-
-- Acute pain in **up to 35%** of patients
-- Most related to **biliary obstruction**
-- Biologic evidence: cytolysis or cholestasis
-- Jaundice or itching may be present
-- Cholangitis is rare
-- Episodes typically **transient** – compatible with migration of mucous material
-
-## MCN: Presentation – Mechanisms of Obstruction
-
-1. **Migration** of mucinous material or tumor embolus into bile duct
-2. **Simple compression** of biliary confluence by cystadenoma
-
-**Other acute presentations (rare):**
-- Tumor rupture
-- Superinfection
-- Bleeding
-- Caval compression
-
-## Figure 88B.4: Tumor Protrusion in Bile Duct
-
-**Description:**
-- **A**: Dilated bile ducts upstream of cyst in segment IV
-- **B**: Tumor (arrow) protruding into left bile duct on resected specimen
-- Can occur even with small cystadenomas (<4 cm)
-
-## MCN: Differential Diagnosis
-
-**Main differential: Simple cysts** (atypical due to bleeding or sclerotherapy)
-
-**Other considerations:**
-- Nonsuppurative granulomatous infection
-- Hepatic abscess
-- Echinococcal cysts
-- Mesenchymal hamartoma
-- Ciliated hepatic foregut cysts
-- Intrahepatic lymphangioma
-- Cystic hemangioma
-- Cystic HCC or ICC
-- Mucin-producing metastases
-- Pancreatic cysts
-
-## MCN: Diagnostic Challenges
-
-**Risk of mistaking cystadenoma for benign cyst:**
-- May lead to simple unroofing
-- **Inappropriate treatment** with high recurrence risk
-
-**Risk of mistaking simple cyst for cystadenoma:**
-- May lead to unnecessary resection
-- Simple cysts do not require complete resection
-
-**Key point:** Cystadenoma-like lesion is almost as likely to be a simple cyst as a cystadenoma
-
-## MCN: Ultrasound Findings
-
-**Characteristic US features:**
-- **Anechoic mass**
-- **Echogenic internal septations**
-- Papillary projections may be visible
-
-**Contrast US:**
-- Reliable exploration
-- Typical **honeycomb enhancement** pattern of cyst wall and septa
-- Septa are **enhanced** (unlike hemorrhagic cyst clots)
-
-## Figure 88B.5: US and Contrast US Comparison
-
-**Description:**
-- **A, B**: Cystadenoma with ovarian-like stroma
-  - Normal US: anechoic with septations
-  - Contrast US: septa enhance (honeycomb pattern)
-- **C, D**: Hemorrhagic simple cyst
-  - Normal US: intracystic material
-  - Contrast US: no enhancement (material = clots)
-
-## MCN: CT Scan Findings
-
-- **Multiloculated hypodense masses**
-- Well-defined wall
-- Fluid attenuation (mucin, blood, or bile)
-- **Fine septal calcifications** (occasional)
-- Wall and septations **enhance** after contrast
-- **Less reliable** than US or MRI
-- May wrongly appear **unilocular** on CT
-
-## MCN: MRI Findings
-
-**T2-weighted images:**
-- Homogeneous **high signal intensity**
-
-**T1-weighted images:**
-- Homogeneous **low or isosignal intensity**
-
-**Signal variation by content:**
-- Mucinous fluid: isosignal
-- Serous fluid: hyposignal
-- Hemorrhagic fluid: hyperintense (fluid-fluid level)
-
-**Septa and wall:** Contrast enhanced
-
-## Figure 88B.6: MRI of Cystadenoma
-
-**Description:**
-- **A**: Hyperintense on T2-weighted images
-- **B**: Septa visible on T1-weighted images
-- **C**: Enhancement after gadolinium injection
-- **D**: Macroscopic specimen (same as Figure 88B.1)
-
-## MCN: Additional Diagnostic Features
-
-**Distinguishing from simple cysts:**
-1. Simple cysts frequently **multiple**; cystadenomas are **single**
-2. **Mild biliary dilation** upstream (1/3 to 2/3 of patients on high-resolution imaging)
-3. **Increased serum alkaline phosphatase** levels (distinctive from simple cysts)
-
-## MCN: Cytology Findings
-
-- Aspiration cytology is **nonspecific** or shows:
-  - Chronic inflammatory exudates
-  - Neutrophils, lymphocytes, macrophages
-- May see:
-  - Nonatypical bland cuboidal-to-columnar epithelial cells
-  - Occasionally arranged in **papillary clusters**
-
-## MCN: Tumor Markers – CA 19-9
-
-**Early observations:**
-- Link between cystadenoma and CA 19-9
-- Expression by epithelial lining
-- Increased intracystic and serum concentrations
-
-**Problems with CA 19-9:**
-- Also expressed by **normal biliary epithelial cells**
-- Very high levels in bile of **nontumoral conditions**
-- Expressed by epithelium of **simple cysts**
-- **Serum and cyst concentrations comparable** in cystadenoma and simple cysts
-- **Inaccurate** for differentiating cystadenoma from cystadenocarcinoma
-
-## MCN: Tumor Markers – CEA and TAG-72
-
-**CEA:**
-- Early suggestion: >600 ng/mL differentiates cystadenoma from benign cysts
-- **Not confirmed** in subsequent studies
-- Concentrations comparable in cystadenoma and simple cysts
-
-**Tumor-Associated Glycoprotein-72 (TAG-72):**
-- **Increased in cystadenoma**
-- **Low in simple cysts**
-- Proved **reliable** to differentiate both lesions
-
-## MCN: Complications – Malignant Transformation
-
-- Considered a **precancerous lesion**
-- Malignancy arises from:
-  - Epithelial lining (cystadenocarcinoma) – most common
-  - Sarcomatous transformation of OS (rare)
-
-**Risk factors:**
-- Epithelial atypia (dysplasia): OR = 8 (95% CI: 2.4–27.0)
-- Intestinal metaplasia: OR = 2.4 (95% CI: 1.2–3.5)
-
-## MCN: Rate of Malignant Transformation
-
-- Reported range: **2% to 30%**
-- When strict OS requirement applied:
-  - Two studies: **~5%** concordant rate
-- Carcinomatous transformation may be **very focal**
-- **Extensive sampling** of entire specimen needed for accurate diagnosis
-
-## MCN: Comparison with Pancreatic MCN
-
-Series comparing biliary and pancreatic MCN have yielded **conflicting results**:
-
-- One study: Slightly **lower** prevalence of low-/intermediate-grade dysplasia in pancreatic MCN
-- Another study: **Lower** prevalence of high-grade dysplasia/CIS in biliary MCN
-
-## MCN: Other Complications
-
-- **Fistulization** into bile duct (incidence unknown)
-  - Documented by ERCP and IOC (not routinely performed)
-  - Symptoms from migration of mucinous content
-- **Rare complications:**
-  - Rupture in peritoneal cavity
-  - Superinfection
-  - Bleeding
-  - Caval compression
-
-## MCN: Management – General Principles
-
-- **Complete excision** required to prevent:
-  - Recurrence of symptoms
-  - Malignant transformation
-- **Ineffective treatments:**
-  - Partial excision
-  - Aspiration
-  - External drainage
-  - Internal drainage
-- 40%–50% of patients at tertiary centers had **previous inappropriate treatments**
-
-## MCN: Management – Recurrence After Fenestration
-
-- Systematic review: **82% recurrence rate** after fenestration or marsupialization
-- Mean time to recurrence: **21 months**
-- May be delayed up to **4 years**
-- Recurrences up to **15 years** after initial operation reported
-- Development of cystadenocarcinoma after partial resection **documented**
-
-## Table 88B.1: Outcome After Fenestration of Cystadenoma (Part 1)
-
-| Reference | Size (cm) | OS | Approach | Recurrence | Follow-up (mo) |
-|-----------|-----------|-----|----------|------------|----------------|
-| Akwari 1990 | NA | Present | Open | Yes | 2 |
-| Akwari 1990 | 8 | Present | Open | Yes | 0.5 |
-| Akwari 1990 | 11 | Present | Open | Yes | 36 |
-| Gadzijev 1996 | NA | Present | Open | Yes | 24 |
-| Regev 2001 | NA | Present | Lap | Yes | NA |
-| Dixon 2001 | NA | Present | Open | Yes | NA |
-| Tan 2002 | NA | Present | Lap | Yes | 20 |
-
-## Table 88B.1: Outcome After Fenestration (Part 2)
-
-| Reference | Size (cm) | OS | Approach | Recurrence | Follow-up (mo) |
-|-----------|-----------|-----|----------|------------|----------------|
-| Koffron 2004 | NA | Present | Lap | No | NA |
-| Erdogan 2006 | NA | Present | Open | Yes | 72 |
-| Teoh 2006 | 17 | Present | Lap | Yes | 3 |
-| Teoh 2006 | 17 | Present | Lap | Yes | 3 |
-| Teoh 2006 | 18 | Present | Open | No | 6 |
-| Delis 2008 | NA | Present | Lap | Yes | NA |
-
-## Table 88B.1: Outcome After Fenestration (Part 3)
-
-| Reference | OS Status | Approach | Recurrence | Follow-up (mo) |
-|-----------|-----------|----------|------------|----------------|
-| Korobkin 1989 | NA | Open | Yes | 60 |
-| Korobkin 1989 | NA | Open | Yes | 360 |
-| Zacherl 2000 | NA | Lap | Yes | 3 |
-| Vogt 2005 | NA | Lap | Yes | 13 |
-| Vogt 2005 | NA | Lap | Yes | 120 |
-| Vogt 2005 | NA | Lap | Yes | 6 |
-| Vogt 2005 | NA | Open | Yes | 4 |
-
-## Table 88B.1: Outcome After Fenestration (Part 4)
-
-| Reference | Size (cm) | OS | Approach | Recurrence | Follow-up (mo) |
-|-----------|-----------|-----|----------|------------|----------------|
-| Thomas 2005 | NA | NA | Unstated | Yes | NA |
-| Thomas 2005 | 16 | NA | Lap + fulguration | No | 12 |
-| Thomas 2005 | 16 | NA | Lap + fulguration | No | 72 |
-| Barabino 2004 | 16 | Absent | Lap | No | 24 |
-| Fiamingo 2004 | 10 | Absent | Lap | No | 24 |
-| Veroux 2005 | 12 | Absent | Lap | No | 14 |
-| Manouras 2008 | 16 | Absent | Lap | No | 6 |
-
-## MCN: Management – Surgical Options
-
-**Surgical approaches:**
-- **Partial hepatectomy**
-- **Enucleation** (dissection plane exists between tumor and parenchyma)
-
-**Important considerations:**
-- Care in **segment IV** to avoid biliary bifurcation injury
-- **IOC** to document potential biliary communication
-- Exclude mucus or tumor material in bile duct
-- Extrahepatic tumors: bile duct resection + bilioenteric reconstruction
-
-## MCN: Management – Additional Points
-
-- **Laparoscopic resection**: Option for trained surgeons
-- **Fulguration** of internal cystic lining: Attempted with occasional success (too limited to recommend)
-- **Percutaneous ethanol injection**: Cannot be recommended
-  - Most cystadenomas are large
-  - Induces morphologic changes preventing follow-up
-- **Frozen-section biopsies**: Can be falsely negative even when repeated
-
-## Cystadenoma Without OS: Introduction
-
-- WHO classification: OS is **prerequisite** for MCN diagnosis
-- Some cystadenomas reported **without OS** even recently
-- Before this diagnosis: **Multiple samples** should be analyzed (OS may be focally present)
-- Unclear if discrete entity or **IPMN-B** with undemonstrated communication
-- Key difference: OS-positive only in women; OS-negative in **both sexes**
-
-## Table 88B.2: Cystadenomas and Cystadenocarcinomas With and Without OS (Part 1)
-
-| Reference | OS | Cystadenoma | Cystadenocarcinoma |
-|-----------|-----|-------------|-------------------|
-| Ishak 1977 | Present | 8 | 6 |
-| Wheeler & Edmondson 1985 | Present | 13 | 4 |
-| Akwari 1990 | Present | 44 | 9 |
-| Devaney 1994 | Present | 44 | 6 |
-| Devaney 1994 | Absent | 8 | 12 |
-| Buetow 1995 | Present | 22 | 4 |
-| Buetow 1995 | Absent | 5 | 3 |
-
-## Table 88B.2: Cystadenomas and Cystadenocarcinomas (Part 2)
-
-| Reference | OS | Cystadenoma | Cystadenocarcinoma |
-|-----------|-----|-------------|-------------------|
-| Owono 2001 | Present | 2 | 0 |
-| Owono 2001 | Absent | 2 | 3 |
-| Regev 2001 | Present | 8 | 0 |
-| Regev 2001 | Absent | 0 | 1 |
-| Koffron 2004 | Present | 6 | 1 |
-| Koffron 2004 | Absent | 27 | 0 |
-| Vogt 2005 | Present | 10 | 1 |
-| Vogt 2005 | Absent | 8 | 3 |
-
-## Table 88B.2: Cystadenomas and Cystadenocarcinomas (Part 3)
-
-| Reference | OS | Cystadenoma | Cystadenocarcinoma |
-|-----------|-----|-------------|-------------------|
-| Thomas 2005 | Present | 18 | 1 |
-| Oh 2006 | Present | 5 | 2 |
-| Oh 2006 | Absent | 2 | 4 |
-| Daniels 2006 | Present | 12 | 0 |
-| Lewin 2006 | Present | 4 | 0 |
-| Lewin 2006 | Absent | 2 | 1 |
-| Lim 2007 | Present | 14 | 3 |
-
-## Table 88B.2: Summary Totals
-
-| OS Status | Cystadenoma | Cystadenocarcinoma | % Malignant |
-|-----------|-------------|-------------------|-------------|
-| Present | 293 | 106 | **26%** |
-| Absent | 58 | 30 | **34%** |
-| NA | 58 | 24 | **29%** |
-
-*Note: Higher apparent malignancy rate in OS-absent group may reflect inclusion of ICC or malignant IPMN-B*
-
-## Cystadenoma Without OS: Incidence
-
-- Largest surgical series (past 15 years): Higher number **with** OS than without
-- Ratio: **5:1 to 10:1** (with:without) in most series
-- Some studies reported:
-  - Equal numbers
-  - Lower numbers with OS
-  - One study: virtually all "cystadenomas" **lacked** OS
-- Discordance likely reflects **lack of strict pathologic definition**
-
-## Cystadenoma Without OS: Pathology
-
-- Typically **multilocular** with mucinous content
-- Epithelium phenotypically **similar to classic cystadenoma**
-- Atypia/dysplasia: Not observed by Devaney (1994) but reported by others
-- **More frequent biliary communication** than OS-positive
-- Higher proportion with **bilious fluid** within cyst
-
-## Figure 88B.7: Cystic Mucinous Tumor Without OS
-
-**Description:**
-- **A**: Macroscopic view – unilocular cyst
-- **B**: H&E – unstratified epithelium of regular cuboidal cells on fibrous wall, **no ovarian-like stroma**
-- **C**: Mucin production in epithelial lining cells
-- **D**: **No progesterone receptor** immunostaining in fibrous wall
-
-## Cystadenoma Without OS: Epithelial Phenotype
-
-| Marker | Expression |
-|--------|------------|
-| CK-7 | Positive |
-| CK-8 | Positive |
-| CK-18 | Positive |
-| CK-19 | Positive |
-| MUC1 | Positive |
-| MUC5 | Positive |
-| MUC6 | Positive |
-| CEA | Negative |
-| CA 19-9 | Negative |
-| MUC3 | Negative |
-
-*Phenotype close to that of large bile ducts*
-
-## Cystadenoma Without OS: Presentation and Diagnosis
-
-- **Both sexes** affected (female/male ratio ~1:1)
-- Age, symptoms, and size **comparable** to OS-positive
-- Peak age: 40–60 years
-- **Imaging cannot differentiate** between OS-positive and OS-negative
-- Cyst fluid: CA 19-9 **always increased**, CEA increased in most
-
-## Cystadenoma Without OS: Natural History and Management
-
-- Very **limited data** on natural history
-- Case reports suggest **morphologic changes** over time:
-  - Progressive increase in diameter
-  - Mural thickening
-  - Development of papillary nodules
-  - Malignant transformation
-- Changes observed over **prolonged periods** (10 years)
-- **Complete resection required** (same as OS-positive)
-- IOC to document potential biliary communication
-
-## Cystadenocarcinoma: Definition
-
-- **Very rare** primary cystic tumors
-- Do **not primarily communicate** with biliary tree
-- Lined by **tubulopapillary malignant epithelium**
-- Rare variants:
-  - Adenosquamous carcinoma
-  - Malignancy developing in stroma
-- First described by **Willis in 1943**
-- By 2000: only **100 cases** reported
-
-## Figure 88B.8: Cystadenocarcinoma Histopathology
-
-**Description:**
-- **A**: Macroscopic – complex lesion with cystic and solid parts
-- **B**: H&E – infiltrative carcinomatous cells forming variably sized glands
-- **C**: H&E of cystic part – epithelial papillary proliferations with **high-grade dysplasia**
-
-## Cystadenocarcinoma: Incidence
-
-- Account for only **0.4% of hepatic malignancies**
-- Most found in **liver**
-- Anecdotal reports in:
-  - Extrahepatic bile duct
-  - Gallbladder
-- Stratified by OS presence/absence
-- Some pathologists reluctant to diagnose without OS (may be cystic ICC or malignant IPMN-B)
-
-## Cystadenocarcinoma: Epidemiology
-
-- Overall female/male ratio: **2:1**
-- With OS: **Exclusively in women**
-- Without OS: **Twice as frequent in men**
-- Age range: **18 to 88 years**
-- Peak: **Late 50s and 60s**
-- ~15–20 years **later** than cystadenomas
-- Difference especially obvious for OS-positive lesions
-
-## Cystadenocarcinoma: Presentation
-
-- Symptoms **virtually always present** (unlike cystadenoma)
-- Initially **indolent**:
-  - Abdominal swelling
-  - Discomfort
-  - Pain
-  - Palpable abdominal mass
-- **Biliary obstruction with jaundice**: 20% of patients
-- Acute symptoms from:
-  - Intracystic hemorrhage
-  - Tumor rupture
-- **Diagnosis often delayed**: mean 29 months from first symptoms
-
-## Cystadenocarcinoma: Origin – Adenoma-Carcinoma Sequence
-
-- No identified risk factors
-- Usually assumed to be **malignant counterpart of cystadenoma**
-- Supporting evidence:
-  - Proliferating cells resemble cystadenoma
-  - Both express biliary-type phenotype
-  - Typical cystadenoma areas **coexist with malignant epithelium** (up to 90%)
-  - Longitudinal studies show progressive development
-- Applies to intrahepatic and extrahepatic; with and without OS
-
-## Cystadenocarcinoma: Risk of Malignant Transformation
-
-- Among resected patients with OS: **~15% malignant**
-- Consistent with choledochal cysts (also premalignant)
-- Higher proportion in OS-absent/undefined group
-- **Discrepancy reasons unclear**:
-  - May include ICC mistaken for cystadenocarcinoma
-  - May include malignant IPMN-B
-- Time for malignant change: **unknown**
-- Once mural nodules appear: may progress within **few months**
-
-## Cystadenocarcinoma: Tumor Extension
-
-- In ~1/3 to 1/2 of surgical patients: tumor **confined to cyst**
-  - Explains high survival rates after complete resection
-- **Parenchymal extension** exists:
-  - Satellite nodules
-  - Perineural invasion
-  - Lymphatic invasion (near glissonian pedicle)
-- **Distant metastases** at diagnosis: **20% of patients**
-
-## Cystadenocarcinoma: Diagnosis – Differential
-
-- Metastases from ovarian/pancreatic cystadenocarcinoma (usually multiple)
-- Main difficulty: Differentiating from:
-  - **Cystadenoma**
-  - **Cystic variants of mass-forming ICC**
-  - **Malignant IPMN-B**
-- Distinctions important for **extent of resection**
-
-## Cystadenocarcinoma: Gross Morphology
-
-- **Solitary** lesions
-- Usually **large**: average 12 cm (up to 40 cm)
-- Can be **small**: <5 cm reported (including 2 cm)
-- **Small size is NOT evidence of benignity**
-- More frequent:
-  - Hemorrhagic or bilious content
-  - Hemorrhage or nodularity in cyst wall
-
-## Figure 88B.9: CT Appearance of Cystadenocarcinoma
-
-**Description:**
-- **A**: **Gross calcifications** along cyst wall
-- **B**: **Heterogeneous tissue** that **enhances** within cyst lumen after contrast injection
-- Features suggesting malignancy but can also be seen in benign cystadenoma
-
-## Cystadenocarcinoma: Imaging Features
-
-**More frequent than in cystadenoma:**
-- Larger septa
-- Intrahepatic cyst debris
-- Bile duct dilation
-- **Enhancement of mural nodules** (CT, MRI, contrast US)
-- **Coarse calcifications** along wall or septa
-
-**Problem:** All features can also occur in **nonmalignant cystadenoma**
-
-## Cystadenocarcinoma: Biology and Tumor Markers
-
-- Increased serum CEA and CA 19-9: **Very rare**
-- When present: usually **mild**
-- Also described in cystadenoma (CA 19-9 >50,000 m/mL reported)
-- **Not helpful** in differentiating from cystadenoma
-- Systematic review: slightly higher proportion above normal range in cystadenocarcinoma
-
-## Cystadenocarcinoma: Cyst Fluid Analysis
-
-- Content: hemorrhagic, bilious, or mixed
-- Fine-needle aspiration cytology:
-  - Early reports: useful
-  - Recent studies: malignant/atypical cells **very infrequently** retrieved
-- CA 19-9 and CEA: usually increased but **comparable to cystadenoma**
-- **Cyst sampling caution**: High risk of **peritoneal seeding**
-- Pleural effusion reported after aspiration
-
-## Cystadenocarcinoma: Treatment
-
-- **Complete resection** required
-- IOC should be considered (some communicate with biliary tree)
-- **Formal resection with wide margin** preferred over enucleation
-  - Tumor extension cannot be reliably assessed preoperatively
-- Near biliary confluence: resection + hepaticojejunostomy
-- **Avoid opening cyst**: peritoneal carcinomatosis reported after accidental rupture
-- Partial resection: **dismal prognosis**
-
-## Cystadenocarcinoma: Prognosis
-
-- After complete resection: **better than HCC or cholangiocarcinoma**
-- **5-year survival: 65%–70%**
-- OS-positive tumors: **more favorable course**
-  - Less frequent parenchymal, vascular, lymphatic invasion
-- Unclear if due to:
-  - Presence of OS itself
-  - Sex (exclusively women)
-  - Tumor invasiveness
-
-## Cystic Variants of IPMN-B: Introduction
-
-- **Relatively new, distinct pathology**
-- Characterized by:
-  - **Intraluminal papillary proliferation** in bile ducts
-  - **Mucin production**
-- Almost exclusively in:
-  - Intrahepatic bile ducts
-  - Left or right bile ducts
-- **No ovarian stroma**
-- Previously described using various terms
-
-## Cystic Variants of IPMN-B: Previous Terminology
-
-Historical terms for what is now IPMN-B:
-- Biliary papilloma
-- Mucin-producing ICC
-- Intraductal mucosal-spreading mucin-producing peripheral cholangiocarcinoma
-- Intraductal growth–type peripheral cholangiocarcinoma
-- Intraductal variant of peripheral cholangiocarcinoma
-
-## Cystic Variants of IPMN-B: Relationship to Pancreatic IPMN
-
-- **Striking similarities** with IPMN-P:
-  - Clinical
-  - Histologic
-  - Phenotypic
-- Both may **coexist in same patient**
-- IPMN-B may develop in **extrahepatic bile ducts**
-  - Including biliary confluence
-  - Different clinical behavior in this location
-
-## Summary: Classification of Cystic Hepatobiliary Neoplasms
-
-| Entity | Ovarian Stroma | Biliary Communication | Sex Predilection |
-|--------|----------------|----------------------|------------------|
-| MCN-L | Present | No | Female only |
-| IPMN-B | Absent | Yes | Both sexes |
-| Cystadenoma without OS | Absent | Variable | Both sexes |
-| Cystadenocarcinoma | Variable | No | F:M = 2:1 |
-
-## Summary: Key Clinical Points
-
-- **MCN with OS**: Complete resection required; ~5% malignant transformation
-- **Cystadenoma without OS**: Complete resection; may be IPMN-B variant
-- **Cystadenocarcinoma**: Complete resection with wide margins; 5-year survival 65%–70%
-- **Fenestration/drainage**: 82% recurrence rate – should be avoided
-- **Frozen section**: Can be falsely negative – do not rely solely on it
-
-## Summary: Diagnostic Pearls
-
-- **Multilocularity** with enhancing septa: suggests cystadenoma
-- **Segment IV location**: classic for MCN
-- **Mural nodules**: raise concern for malignancy (but not specific)
-- **CA 19-9 and CEA**: Not reliable for differentiation
-- **TAG-72**: May differentiate cystadenoma from simple cyst
-- **Imaging cannot definitively** distinguish benign from malignant
+
+## Overview: Simple Cysts
+
+- Most nonparasitic cystic liver lesions are simple cysts.
+- Simple cysts are unilocular.
+- They do not communicate with the biliary tree.
+- They contain serous fluid.
+- Their epithelium may divide to account for volume expansion.
+- They are not considered tumors and have no malignant potential.
+- They do not tend to recur after partial resection.
+
+## Solid Malignancies That Become Cystic
+
+- Primary or secondary solid hepatic malignancies may become cystic through tumor necrosis.
+- Total cystic change is extremely rare.
+- Reported examples include embryonic liver sarcoma.
+- Reported examples include malignant fibrous histiocytoma.
+- Reported examples include metastases from neuroendocrine tumors.
+- Reported examples include metastases from colorectal primaries.
+
+## Primarily Cystic Hepatobiliary Neoplasms
+
+- Primarily cystic hepatobiliary neoplasms are extremely rare.
+- They are of biliary origin.
+- They include benign tumors with malignant potential.
+- They include malignant tumors.
+- Historical names: cystadenoma and cystadenocarcinoma.
+
+## Historical Nomenclature
+
+- Cystadenoma and cystadenocarcinoma were the traditional names.
+- Increasing evidence suggests a wider group of biliary cystic neoplasms.
+- These resemble pancreatic mucinous cystic neoplasms and intraductal papillary mucinous neoplasms.
+- The main distinction relates to ovarian stroma and bile duct communication.
+
+## Classification Confusion
+
+- Biliary cystic neoplasia has been confused with other cystic lesions.
+- Pancreatic mucinous cyst classification has evolved.
+- Biliary classification has evolved in parallel.
+- The presence or absence of ovarian stroma is a key discriminator.
+- Communication with the biliary tree is another key discriminator.
+
+## WHO 2010 Classification Proposal
+
+- The 2010 WHO Classification of Tumours of the Digestive System proposed reclassification.
+- Previous biliary cystadenoma/adenocarcinoma should be classified as MCN when ovarian stroma is present.
+- It should be classified as IPMN of the bile duct when the tumor communicates with the biliary tree.
+- IPMN of the bile duct is abbreviated IPMN-B.
+
+## Unresolved Classification Issues
+
+- Some hepatic cystic neoplasms with mucinous epithelium lack ovarian stroma.
+- Some lack demonstrated bile duct communication.
+- Communication is not always demonstrated.
+- The WHO 2010 classification is not widely applied even today.
+- This casts confusion on previous descriptions and reports of cystadenoma.
+
+## Geographic Variation
+
+- The ratio of MCN to IPMN-B varies between geographic areas.
+- MCN to IPMN-B ratio is greater than 1 in the West.
+- MCN to IPMN-B ratio is less than 1 in Asia.
+- Geographic variation may influence reported case mixes.
+
+## Literature Limitations
+
+- Detailed tumor characteristics are not always described.
+- Large series are very limited because the tumors are rare.
+- The two largest series included 52 and 54 patients.
+- Most studies involve fewer than 10 patients.
+- Many references are case reports.
+
+## Definition: Edmondson and Wheeler
+
+- Edmondson defined cystadenoma in 1958.
+- Wheeler and Edmondson refined the definition in 1985.
+- The definition was strict and included three features.
+- Feature 1: multilocular lesion composed of multiloculated cysts.
+- Feature 2: lined by columnar epithelium.
+- Feature 3: accompanied by densely cellular ovarian-like stroma.
+
+## Devaney Revision: 1994
+
+- Devaney and colleagues retrospectively analyzed a larger series of 70 patients.
+- Most patients fulfilled the Edmondson and Wheeler criteria.
+- The strict definition was considered too restrictive.
+- Ovarian stroma was inconsistently observed.
+- Not all cystadenoma-like lesions were multilocular.
+- Epithelium was not exclusively columnar.
+
+## Devaney Revision Findings
+
+- One-third of cases had cuboidal epithelium.
+- Only 14 percent of tumors lacked ovarian stroma.
+- Only one patient had a unilocular tumor.
+- That unilocular tumor was a cystadenocarcinoma.
+- The authors suggested including cystic tumors with and without ovarian stroma.
+- They also suggested including unilocular gross appearance.
+
+## Revision: Benefits and Confusion
+
+- The revision showed cystadenoma-like lesions encompass different entities.
+- Tumors with ovarian stroma were observed exclusively in women.
+- Tumors without ovarian stroma were observed in both sexes.
+- Their courses may differ.
+- However, detailed pathologic descriptions were not always provided.
+- Some reported lesions may resemble atypical benign cysts or cystic intrahepatic cholangiocarcinoma.
+
+## Two Proposed Biliary Groups
+
+- Biliary cystic tumors can be divided by stroma and bile duct communication.
+- Group 1: mucinous cystic neoplasm.
+- Group 2: intraductal papillary mucinous neoplasm of the bile duct.
+- These are proposed counterparts of pancreatic cystic neoplasms.
+
+## Group 1: MCN
+
+- MCN has ovarian stroma.
+- MCN typically does not communicate with the bile duct.
+- MCN is the biliary counterpart of pancreatic mucinous cystadenoma.
+- MCN of the liver is abbreviated MCN-L.
+
+## Group 2: IPMN-B
+
+- IPMN-B lacks ovarian stroma.
+- IPMN-B communicates with the biliary ducts.
+- IPMN-B resembles pancreatic IPMN.
+- Pancreatic IPMN is abbreviated IPMN-P.
+
+## IPMN-B Presentation
+
+- Most IPMN-B cases present as tubular or fusiform dilation of the involved bile duct.
+- Some IPMN-B cases present as cystic dilations.
+- Cystic dilation is known as cyst-forming IPMN-B.
+- Cyst-forming IPMN-B resembles cyst-forming branch-duct IPMN-P.
+
+## MCN-L Introduction
+
+- The most classic primary cystic tumors of the liver are hepatobiliary cystadenomas.
+- These tumors are of biliary origin.
+- They may occur anywhere along the biliary tree.
+- Locations include common hepatic duct, cystic duct, or gallbladder.
+- The most frequent location is the liver, in 83 to 94 percent of patients.
+
+## MCN-L Malignant Potential
+
+- These tumors are known for inherent risk of malignant transformation.
+- Malignant transformation is common to adenomatous lesions.
+- The risk of malignant transformation of MCN-L remains somewhat ill-defined.
+
+## Incidence
+
+- Cystadenomas are exceedingly rare.
+- No accurate incidence estimates are available.
+- The two largest series included 52 and 54 patients.
+- Most studies involved fewer than 10 patients.
+- In the early 2000s, fewer than 200 patients had been reported.
+
+## Prevalence Quote
+
+- It is frequently quoted that intrahepatic cystadenomas constitute less than 5 percent of cystic liver lesions.
+- This quote is based on an old report.
+- The figure is likely overestimated.
+- Simple cysts of the liver are more prevalent in adults than previously thought.
+
+## Pathology: Gross Size
+
+- Cystadenomas are almost always solitary.
+- They may range in size from less than 1 cm to 40 cm.
+- They are generally large.
+- Mean diameter is about 15 cm.
+- This suggests slow growth.
+
+## Location Distribution
+
+- Cystadenomas have been reported equally in right and left liver.
+- They may involve both lobes.
+- Approximately one-third each in right, left, and both lobes.
+- A striking feature is high proportion in the left paramedian section.
+- Segment IV or left liver is frequently involved.
+
+## Left Paramidline Predominance
+
+- Recent series show a very high proportion in segment IV or left liver.
+- Literature images also show tumors in this location almost exclusively.
+- Figure 88B.1 illustrates a segment IV tumor.
+- Location is an important clue in imaging and differential diagnosis.
+
+## Figure 88B.1: CT Description
+
+- Figure 88B.1 shows cystadenoma with ovarian-like stroma.
+- The cyst has a thin wall.
+- The cyst has septa.
+- Septa enhance after contrast injection.
+- Panel A is without injection.
+- Panel B is with injection.
+- The tumor is in segment IV.
+
+## Gross Pathology
+
+- Cystadenomas are grossly lobulated.
+- They are multiloculated.
+- They usually contain clear to mucinous fluid.
+- Hemorrhagic fluid may be present.
+- Hemorrhagic fluid is very rare.
+- Hemorrhagic fluid should raise suspicion of malignancy.
+- Bilious content is very unusual.
+
+## Lack of Biliary Communication
+
+- Lack of communication with the biliary tree is a distinctive feature.
+- Fistulization of cystadenoma into the biliary tree has been reported.
+- Fistulization may explain bilious content.
+- This is similar to pancreatic mucinous cystadenoma.
+
+## Internal Lining
+
+- The internal lining is generally smooth.
+- It may contain microscopic polypoid lesions.
+- It may contain macroscopic polypoid lesions projecting into the lumen.
+- Figure 88B.2 illustrates microscopic and macroscopic polypoid lesions.
+
+## Figure 88B.2: Polypoid Lesions
+
+- Figure 88B.2 shows cystadenoma with ovarian-like stroma.
+- Panel A shows microscopic polypoid lesions.
+- Panel B shows macroscopic polypoid lesions.
+- Arrows in Panel B point to the lesions.
+- The internal lining can be smooth but may contain these lesions.
+
+## Three Layers of the Cyst Wall
+
+- Layer 1: epithelial layer.
+- Layer 2: mesenchymal stroma.
+- Layer 3: outer layer of collagen connective tissue.
+- The outer layer separates the tumor from adjacent parenchyma.
+- Figure 88B.3 illustrates these layers.
+
+## Figure 88B.3: Macroscopic and Microscopic View
+
+- Figure 88B.3 shows cystadenoma with ovarian-like stroma.
+- Panel A: macroscopic multilocular cyst.
+- Panel B: hematoxylin and eosin staining shows regular epithelial lining.
+- Panel B also shows densely packed ovarian-like stroma.
+- Panel B shows a hyalinized fibrous band separating cyst from liver.
+- Panel C: progesterone-receptor-positive cells in stroma.
+- Panel D: simple biliary cyst for comparison.
+
+## Epithelial Lining
+
+- The epithelial lining resembles pancreatic cystadenoma.
+- It consists of glandular, nonciliated cells.
+- Cells are arranged in a single flat row.
+- Occasional papillary or polypoid projections may occur.
+- Pseudostratifications may occur.
+- Crypt-like invaginations may occur.
+
+## Columnar and Cuboidal Epithelium
+
+- In two-thirds of patients, epithelium is columnar.
+- In one-third, epithelium is a combination of columnar and cuboidal.
+- The epithelial lining may show denuded areas.
+- Denuded areas may show chronic inflammation and hemorrhage.
+- Columnar cells have benign-appearing, basally located nuclei.
+- Columnar cells contain intracellular mucin.
+
+## Mucinous Epithelium
+
+- Mucinous epithelium may be lacking in up to 20 percent of cases.
+- Lack of mucinous epithelium may represent an initial tumor phase.
+- Appearance of mucinous epithelium may represent the next phase in tumorigenic progression.
+
+## Papillary Infoldings and Atypia
+
+- The lining epithelium occasionally shows papillary infoldings.
+- Mild epithelial atypia may be present.
+- Mild atypia includes slight increase in size of basally located nuclei.
+- Mild atypia is at least focally present in most patients.
+
+## Severe Dysplasia and Metaplasia
+
+- More severe dysplasia is much less frequent.
+- Severe dysplasia includes multilayer appearance of hyperchromatic cells.
+- Severe dysplasia includes loss of polarity.
+- Foci of intestinal metaplasia are rare.
+- Intestinal metaplasia appears as numerous goblet cells.
+- Atypia and metaplasia suggest high risk of malignant transformation.
+
+## Epithelial Phenotype
+
+- Epithelium shows strong and diffuse cytoplasmic staining for CEA.
+- Epithelium shows strong and diffuse cytoplasmic staining for CA19-9.
+- CA-125 staining is focal or absent.
+- Epithelium stains positive for CK-7.
+- Epithelium stains positive for CK-19.
+- Epithelium stains positive for CK-8 and CK-18.
+- This supports a biliary origin.
+
+## Negative or Focal Markers
+
+- Epithelium is negative for inhibin-alpha.
+- Epithelium is negative for vimentin.
+- Epithelium is negative for estrogen or progesterone receptors.
+- CD56 is only expressed focally.
+
+## Stroma Appearance
+
+- Stroma consists of compact bland spindle-shaped cells.
+- Nuclei are round to oval.
+- Appearance is reminiscent of ovarian stroma.
+- Stroma may also resemble primitive mesenchymal elements of developing biliary system.
+- Stroma may be abundant or diffuse in about half of patients.
+- Stroma may be only focal in 10 percent of patients.
+- Mitotic activity is not prominent.
+
+## Stroma Immunophenotype
+
+- Stroma expresses estrogen and progesterone receptors.
+- This resembles pancreatic cystadenoma stroma.
+- Stroma expresses inhibin-alpha.
+- Inhibin-alpha is a gonadal protein with limited expression in sex cord-stromal tissue.
+- Stroma is immunoreactive for alpha-smooth muscle actin.
+- Stroma is immunoreactive for vimentin.
+- Stroma is immunoreactive for desmin.
+- Stroma has no immune reaction with CEA, CA19-9, or CA-125.
+
+## Pseudocapsule and Enucleation
+
+- A densely hyalinized pseudocapsule surrounds the tumor.
+- The pseudocapsule separates tumor from adjacent liver tissue.
+- This explains why these tumors can be enucleated.
+
+## Hepatic Versus Pancreatic MCN
+
+- Few studies compare hepatic and pancreatic mucinous cystadenomas.
+- One report found denser and more abundant stroma in hepatic lesions.
+- It found more intense estrogen or progesterone receptors in hepatic lesions.
+- It found more inhibin-alpha in hepatic lesions.
+- The significance of these differences is unclear.
+
+## Risk Factors
+
+- No clearly identified risk factors apart from sex.
+- Cystadenomas with ovarian stroma are exclusively observed in women.
+- They are observed in more than 90 percent of women, as with pancreatic cystadenoma.
+- Previous oral contraceptive use does not appear distinctive.
+
+## Origin Hypotheses
+
+- Several hypotheses are based on pathologic features.
+- Features include ovarian-like stroma.
+- Features include occasional eosinophilic or endocrine cells.
+- It is unclear whether cystadenomas are congenital or acquired neoplastic lesions.
+
+## Similarity Across Locations
+
+- Cystadenomas with ovarian stroma resemble lesions in liver, pancreas, retroperitoneum, and ovary.
+- The common ovarian-like stroma contains estrogen and progesterone receptors.
+- It also contains inhibin-alpha.
+- These similarities suggest a common pathway of tumor development.
+- Simultaneous hepatic and pancreatic cystadenoma is exceedingly rare.
+- Simultaneous hepatic and ovarian cystadenoma is exceedingly rare.
+
+## Ectopic Ovarian Cell Hypothesis
+
+- During embryonic development, ectopic ovarian cells may migrate to liver or pancreas.
+- These cells may release hormones and growth factors.
+- This may cause endodermally derived epithelium to proliferate.
+- Proliferation may finally form a tumor.
+- Right and left primordial gonads are located under the diaphragm before descent.
+- They lie near the dorsocranial side of liver and tail of pancreas.
+- Gonadal surface cells may detach and attach to nearby organs.
+- This may explain pancreatic body or tail predominance.
+- It may also explain apparent segment IV predominance in liver.
+
+## Embryonic Mesenchyma Hypothesis
+
+- Ovarian-like stroma resembles primitive embryonic mesenchyma of gallbladder and large bile ducts.
+- This mesenchyma contributes to connective tissue surrounding bile ducts.
+- Tumors may derive from ectopic embryonal tissue destined to form gallbladder.
+- Tumors may derive from ectopic embryonic rests of primitive foregut in liver.
+- Splenogonadal fusion has been documented.
+- Endocrine cells are demonstrated in about 50 percent of cystadenomas.
+- This is compatible with development from peribiliary glands.
+
+## Presentation: Sex and Age
+
+- Intrahepatic biliary cystadenoma with ovarian stroma is exclusively observed in women.
+- There are few exceptions.
+- Age at diagnosis ranges from 1 year to 70 years.
+- Peak age is fourth or early fifth decade.
+
+## Symptoms
+
+- Tumor is often discovered during workup of epigastric pain.
+- Tumor is often discovered during workup of right upper quadrant pain.
+- Vague abdominal complaints may occur.
+- Complaints include abdominal discomfort or swelling.
+- Palpation of an abdominal mass that moves freely with respiration is classic.
+
+## Large Tumor Effects
+
+- Tumor may grow to considerable size.
+- Gradual increase in abdominal girth may occur.
+- Compression of stomach or duodenum may occur.
+- Slow progression makes symptom onset insidious.
+- Symptoms may evolve for a prolonged period before treatment.
+- Large tumors are over-represented in reports.
+
+## Incidental Discovery
+
+- Imaging is increasingly used for minor symptoms.
+- Cystadenomas are often discovered incidentally.
+- Some may not be identified.
+- Some may be mistaken for simple cysts.
+
+## Acute Pain and Biliary Obstruction
+
+- Acute episodes of pain are reported in up to 35 percent of patients.
+- Most acute episodes relate to biliary obstruction.
+- Concomitant cytolysis or cholestasis may occur.
+- Jaundice or itching may be present.
+- Cholangitis is rare.
+- Episodes are typically transient.
+- Jaundice tends to resolve spontaneously.
+- This is compatible with migration of mucous material or tumor embolus into bile duct.
+
+## Tumor Protrusion into Bile Duct
+
+- Tumor protrusion into bile duct lumen has been reported.
+- It can occur even for small cystadenomas less than 4 cm.
+- Alternative mechanism is simple compression of biliary confluence.
+- Figure 88B.4 illustrates tumor protrusion into the bile duct.
+
+## Figure 88B.4: Bile Duct Protrusion
+
+- Figure 88B.4 shows cystadenoma with ovarian-like stroma.
+- Panel A shows dilated bile ducts upstream of a segment IV cyst.
+- Panel B shows tumor protruding into the left bile duct.
+- The arrow in Panel B points to the tumor.
+- This illustrates biliary obstruction by tumor protrusion.
+
+## Other Acute Presentations
+
+- Tumor rupture has been reported.
+- Superinfection has been reported.
+- Bleeding has been reported.
+- Caval compression has been reported.
+- These causes are rare.
+
+## Diagnosis: Main Differential
+
+- Main differential includes other cystic tumors.
+- Most notably cystadenocarcinoma.
+- Main benign differential is simple cysts.
+- Simple cysts may become atypical on imaging after intracystic bleeding.
+- Simple cysts may become atypical after previous sclerotherapy.
+
+## Mistaking Cystadenoma for Simple Cyst
+
+- Risk of mistaking cystadenoma for benign cyst is inappropriate simple unroofing.
+- Simple unroofing has high risk of recurrence.
+- Mistaking simple or atypical cyst for cystadenoma may lead to risky and unwarranted resection.
+- Simple cysts do not require complete resection.
+- Simple cysts are very common.
+- A cystadenoma-like lesion is almost as likely to be a simple cyst as a cystadenoma.
+
+## Clinical History in Hemorrhagic Cysts
+
+- Clinical history is unreliable for diagnosing hemorrhagic cysts.
+- Intracystic hemorrhage can occur without symptoms.
+- Diagnosis mainly relies on imaging.
+
+## Other Differential Diagnoses
+
+- Nonsuppurative granulomatous infection of a simple cyst.
+- Hepatic abscess.
+- Echinococcal cysts.
+- Mesenchymal hamartoma.
+- Ciliated hepatic foregut cysts.
+- Intrahepatic lymphangioma.
+- Cystic hemangioma.
+- Cystic forms of hepatocellular carcinoma.
+- Intrahepatic cholangiocarcinoma.
+- Mucin-producing metastases from thyroid or colon carcinoma.
+- Cystic metastases from ovary, melanoma, kidney, and neuroendocrine tumors.
+- Occasionally confused with pancreatic cysts.
+
+## Imaging: Ultrasound
+
+- Characteristic ultrasound finding is an anechoic mass.
+- Echogenic internal septations are characteristic.
+- Papillary projections into cystic space may be seen.
+- Figure 88B.5 illustrates the ultrasound appearance described in the text.
+
+## Figure 88B.5: Ultrasound Description
+
+- Figure 88B.5 is described as showing the characteristic ultrasound appearance.
+- Key feature: anechoic mass.
+- Key feature: echogenic internal septations.
+- Papillary projections may also be seen.
+- Contrast ultrasound can show honeycomb enhancement of cyst wall and septa.
+- Intracystic clot in complicated simple cyst is not enhanced.
+- Peripheral enhancement of simple cyst corresponds to compressed liver.
+- This should be differentiated from cystadenoma wall enhancement.
+
+## Imaging: CT
+
+- CT shows multiloculated hypodense masses.
+- The wall is well-defined.
+- Content shows fluid attenuation due to mucin, blood, or bile.
+- Fine septal calcifications may occasionally be seen.
+- Wall and septations enhance after contrast.
+- Figure 88B.1 shows this CT pattern.
+
+## Imaging: MRI
+
+- MRI typically shows a fluid-containing multilocular cyst.
+- T2-weighted images show homogeneous high signal intensity.
+- T1-weighted images show homogeneous low or isosignal intensity.
+- Signals vary with cystic fluid content.
+- Mucinous fluid appears isosignal.
+- Serous fluid appears hyposignal.
+- Hemorrhagic fluid appears hyperintense.
+- Hemorrhagic signal may be seen only in lower part of a fluid-fluid level.
+- Thin internal septa separate fluid-filled spaces.
+- Septa and wall enhance with contrast.
+- Figure 88B.6 illustrates this MRI description.
+
+## Figure 88B.6: MRI Description
+
+- Figure 88B.6 is described as showing the MRI pattern.
+- Fluid-containing multilocular cyst.
+- High signal on T2-weighted images.
+- Low or isosignal on T1-weighted images.
+- Signal depends on mucinous, serous, or hemorrhagic content.
+- Thin internal septa separate fluid spaces.
+- Wall and septa enhance with contrast.
+
+## Contrast Ultrasound
+
+- Contrast ultrasound is a reliable exploration.
+- It shows typical honeycomb enhancement pattern.
+- Enhancement involves cyst wall and septa.
+- An intracystic structure in complicated simple cysts corresponds to clot.
+- Clot is not enhanced.
+- Peripheral enhancement of simple cyst corresponds to compressed adjacent liver.
+- This must be differentiated from cystadenoma wall enhancement.
+
+## CT Reliability
+
+- CT is less reliable and accurate than ultrasound or MRI for cystic lesions.
+- Cystadenoma may wrongly appear unilocular on CT.
+- Ultrasound and MRI can visualize internal septa.
+
+## Additional Features Differentiating Simple Cysts
+
+- Simple cysts are frequently multiple.
+- Cystadenomas are single lesions.
+- Biliary dilation was considered uncommon in cystadenoma.
+- Mild upstream enlargement is probably more frequent than previously thought.
+- Higher resolution imaging showed enlargement in one- to two-thirds of patients in a recent series.
+- Increased serum alkaline phosphatase may be distinctive from simple cysts.
+
+## Cytology
+
+- Aspiration cytology is nonspecific.
+- It may show chronic inflammatory exudates.
+- Exudates contain neutrophils, lymphocytes, and macrophages.
+- A few groups of nonatypical bland cuboidal-to-columnar epithelial cells may be seen.
+- Cells may be arranged in papillary clusters.
+
+## Tumor Markers
+
+- Tumor marker measurement in hepatobiliary cystic lesions is infrequent.
+- Results are confusing.
+- Early case reports linked cystadenoma with CA19-9.
+- CA19-9 is expressed by epithelial lining.
+- Intracystic and serum CA19-9 concentrations may be increased.
+
+## CA19-9 Caveat
+
+- CA19-9 is also expressed by normal biliary epithelial cells.
+- Very high CA19-9 levels have been measured in bile in nontumoral conditions.
+- CA19-9 is therefore not specific in isolation.
+
+## Tables in the Source Excerpt
+
+- No formal tables appear in the supplied pages.
+- Key comparisons are presented as bullet summaries.
+- Figures 88B.1 to 88B.4 are represented by descriptive slides.
+- Figures 88B.5 and 88B.6 are represented from the text descriptions.
+- References are omitted as requested.
+
+## Key Take-Home Points
+
+- Simple cysts are common and nonneoplastic.
+- Primarily cystic hepatobiliary neoplasms are rare.
+- MCN has ovarian stroma and usually lacks bile duct communication.
+- IPMN-B lacks ovarian stroma and communicates with bile ducts.
+- MCN-L is most often in segment IV or left liver.
+- Imaging relies on multilocularity, septa, wall enhancement, and polypoid lesions.
+- Surgery should avoid simple unroofing when cystadenoma is suspected.
+- Malignant transformation risk makes accurate diagnosis important.
